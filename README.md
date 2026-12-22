@@ -29,7 +29,7 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
       <img alt="pandas" src="https://img.shields.io/badge/pandas-30363d?style=flat-square">
       <img alt="Plotly" src="https://img.shields.io/badge/Plotly-30363d?style=flat-square">
       <br><br>
-      <a href="docs/Informe_Airbnb_Buenos_Aires_largo.pdf#page=7">Ver sección → (ver sección 3)</a>
+      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf#page=7">Ver sección → (ver sección 3)</a>
     </td>
     <td width="33%" valign="top">
       <a href="docs/Informe_Airbnb_Buenos_Aires_largo.pdf"><img src="images/31_portada_caro_barato.png" alt="Caro, barato y estable en Buenos Aires"></a>
@@ -45,7 +45,7 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
       <img alt="pandas" src="https://img.shields.io/badge/pandas-30363d?style=flat-square">
       <img alt="Plotly" src="https://img.shields.io/badge/Plotly-30363d?style=flat-square">
       <br><br>
-      <a href="docs/Informe_Airbnb_Buenos_Aires_largo.pdf#page=17">Ver sección → (ver sección 7)</a>
+      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf#page=17">Ver sección → (ver sección 7)</a>
     </td>
     <td width="33%" valign="top">
       <a href="docs/Informe_Airbnb_Buenos_Aires_largo.pdf"><img src="images/28_portada_mirada_geografica.png" alt="Mirada geográfica de Buenos Aires"></a>
@@ -61,7 +61,7 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
       <img alt="Vecinos cercanos" src="https://img.shields.io/badge/Vecinos%20cercanos-30363d?style=flat-square">
       <img alt="deck.gl" src="https://img.shields.io/badge/deck.gl-30363d?style=flat-square">
       <br><br>
-      <a href="docs/Informe_Airbnb_Buenos_Aires_largo.pdf#page=22">Ver sección → (ver sección 11)</a>
+      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf#page=22">Ver sección → (ver sección 11)</a>
     </td>
   </tr>
 </table>
@@ -71,7 +71,7 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
 - Casi tres de cada cuatro anfitriones tienen un solo anuncio, pero el 2,4% que tiene 10 o más maneja el 27% de la oferta.
 - Más del 92% son departamentos enteros. Una habitación privada cuesta, en mediana, menos de la mitad.
 - Palermo reúne el 35% de los departamentos enteros. **Puerto Madero** es el único barrio que se despega en precio: casi duplica la mediana de la ciudad.
-- Los departamentos caros se juntan: un departamento caro tiene en promedio 39% de vecinos caros, contra 21% de uno que no lo es.
+- Los departamentos caros se juntan: un departamento caro tiene en promedio 38% de vecinos caros, contra 21% de uno que no lo es.
 - El barrio explica solo el 7% de las diferencias de precio entre departamentos. El resto depende de tamaño, edificio y otros factores que estos datos no miden.
 
 Todo son **asociaciones sobre una sola foto**, con precios publicados (no pagados) y ubicaciones corridas hasta 150 m por privacidad. En el informe, la sección "Lo que no se puede concluir" lo detalla.

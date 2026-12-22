@@ -1,5 +1,7 @@
 # Airbnb en Buenos Aires: precio, calidad y reseñas
 
+**Mapa interactivo:** https://lucasbarrion.github.io/airbnb-buenos-aires-/mapa_3d.html
+
 **Análisis exploratorio de ~22.800 publicaciones activas de Airbnb en la Ciudad de Buenos Aires, con datos abiertos de Inside Airbnb (foto del 23/09/2026).**
 
 `Python` · `pandas` · `Plotly` · `Jupyter` · `Airbnb` · `Análisis exploratorio`

@@ -7,7 +7,7 @@
   <a href="https://insideairbnb.com/get-the-data/"><img alt="Datos" src="https://img.shields.io/badge/DATOS-Inside%20Airbnb-8b949e?style=flat-square"></a>
 </p>
 
-> Análisis exploratorio con datos abiertos de [Inside Airbnb](https://insideairbnb.com/get-the-data/), corte del 23/09/2026. No hay cliente ni caso inventado: quise mirar el mercado como es, quién publica, qué tipo de alojamiento hay, dónde está y cuánto cuesta, sin afirmar nada que los datos no permitan afirmar.
+> Análisis exploratorio de la Ciudad de Buenos Aires (CABA) con datos abiertos de [Inside Airbnb](https://insideairbnb.com/get-the-data/), corte del 23/09/2026. No incluye el Gran Buenos Aires ni el resto del AMBA. No hay cliente ni caso inventado: quise mirar el mercado como es, quién publica, qué tipo de alojamiento hay, dónde está y cuánto cuesta, sin afirmar nada que los datos no permitan afirmar.
 
 ## Proyectos publicados
 

@@ -106,4 +106,3 @@ Datos de [Inside Airbnb](https://insideairbnb.com), licencia [CC BY 4.0](https:/
 
 ---
 
-**Lucas Barrionuevo** · estudiante de Administración de Empresas (UES21), Córdoba, Argentina · en búsqueda de una pasantía como analista de datos.

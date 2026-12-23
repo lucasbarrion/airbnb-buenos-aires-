@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://lucasbarrion.github.io/airbnb-buenos-aires-/mapa_3d.html"><img alt="Mapa interactivo" src="https://img.shields.io/badge/MAPA-interactivo-FF6070?style=flat-square"></a>
-  <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf"><img alt="Informe PDF" src="https://img.shields.io/badge/INFORME-PDF-1f6feb?style=flat-square"></a>
+  <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf"><img alt="Informe PDF" src="https://img.shields.io/badge/INFORME-PDF-1f6feb?style=flat-square"></a>
   <a href="docs/metodologia.md"><img alt="Metodología" src="https://img.shields.io/badge/METODOLOG%C3%8DA-limpieza%20y%20decisiones-3fb950?style=flat-square"></a>
   <a href="https://insideairbnb.com/get-the-data/"><img alt="Datos" src="https://img.shields.io/badge/DATOS-Inside%20Airbnb-8b949e?style=flat-square"></a>
 </p>
@@ -16,7 +16,7 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf"><img src="images/30_portada_alojamiento.png" alt="Análisis del alojamiento en Buenos Aires"></a>
+      <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf"><img src="images/30_portada_alojamiento.png" alt="Análisis del alojamiento en Buenos Aires"></a>
       <br>
       <b>01 · Análisis del alojamiento Airbnb en Buenos Aires</b>
       <br><br>
@@ -29,10 +29,10 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
       <img alt="pandas" src="https://img.shields.io/badge/pandas-30363d?style=flat-square">
       <img alt="Plotly" src="https://img.shields.io/badge/Plotly-30363d?style=flat-square">
       <br><br>
-      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf#page=7">Ver sección → (ver sección 3)</a>
+      <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf#page=7">Ver sección → (ver sección 3)</a>
     </td>
     <td width="33%" valign="top">
-      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf"><img src="images/31_portada_caro_barato.png" alt="Caro, barato y estable en Buenos Aires"></a>
+      <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf"><img src="images/31_portada_caro_barato.png" alt="Caro, barato y estable en Buenos Aires"></a>
       <br>
       <b>02 · Caro, barato y estable en Buenos Aires</b>
       <br><br>
@@ -45,10 +45,10 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
       <img alt="pandas" src="https://img.shields.io/badge/pandas-30363d?style=flat-square">
       <img alt="Plotly" src="https://img.shields.io/badge/Plotly-30363d?style=flat-square">
       <br><br>
-      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf#page=17">Ver sección → (ver sección 7)</a>
+      <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf#page=17">Ver sección → (ver sección 7)</a>
     </td>
     <td width="33%" valign="top">
-      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf"><img src="images/28_portada_mirada_geografica.png" alt="Mirada geográfica de Buenos Aires"></a>
+      <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf"><img src="images/28_portada_mirada_geografica.png" alt="Mirada geográfica de Buenos Aires"></a>
       <br>
       <b>03 · Mirada geográfica de Buenos Aires</b>
       <br><br>
@@ -61,7 +61,7 @@ Tres miradas sobre la misma base de **22.825 anuncios** de **11.356 anfitriones*
       <img alt="Vecinos cercanos" src="https://img.shields.io/badge/Vecinos%20cercanos-30363d?style=flat-square">
       <img alt="deck.gl" src="https://img.shields.io/badge/deck.gl-30363d?style=flat-square">
       <br><br>
-      <a href="docs/Informe_Airbnb_Buenos_Aires_A4.pdf#page=22">Ver sección → (ver sección 11)</a>
+      <a href="visuals/Informe_Airbnb_Buenos_Aires_A4.pdf#page=22">Ver sección → (ver sección 11)</a>
     </td>
   </tr>
 </table>
